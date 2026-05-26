@@ -51,14 +51,14 @@
     </div>
 
     <!-- Audio tự động phát -->
-    <audio id="myAudio" autoplay playsinline>
-        <source src="music/Birthday.mp3" type="audio/mpeg">
+    <audio id="myAudio" autoplay playsinline loop preload="auto">
+        <source src="music/Birthday.m4a" type="audio/mp4">
     </audio>
 
     <script src="main.js"></script>
 
     <script>
-        window.onload = function () {
+        window.addEventListener('load', function () {
             var audio = document.getElementById("myAudio");
             audio.muted = false;
 

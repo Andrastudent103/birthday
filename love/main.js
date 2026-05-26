@@ -419,7 +419,7 @@ function draw(){
 
 draw();
 
-window.onload = function() {
+window.addEventListener('load', function() {
     var audio = document.getElementById("myAudio");
     
     // Try to play the audio
@@ -442,4 +442,4 @@ window.onload = function() {
     
     // Set volume (optional)
     audio.volume = 0.7;
-};
+});
